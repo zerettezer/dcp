@@ -1,0 +1,5 @@
+cryptography>=42
+prompt_toolkit>=3.0
+PyQt6>=6.6
+# optional: numpy (better noise suppression for calls)
+# prompt_toolkit is only for the TUI, PyQt6 only for the GUI
